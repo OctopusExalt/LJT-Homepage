@@ -9,7 +9,7 @@ redirect_from:
 
 I am a first-year PhD candidate in the HKUST NLP Group. My research focuses on natural language processing and machine learning.
 
-## Research Skills and Interests
+## Skills and Research Interests
 
 - Natural language processing
 - Machine learning
@@ -17,7 +17,7 @@ I am a first-year PhD candidate in the HKUST NLP Group. My research focuses on n
 - Hallucination in vision-language models (VLMs)
 - LLM truthfulness and interpretability
 
-## Education
+## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present)
   - HKUST NLP Group
