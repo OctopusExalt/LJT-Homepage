@@ -13,8 +13,8 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
   - HKUST NLP Group, led by Professor Junxian He
-  - Supervisor: Professor Junxian He, who previously advised me during my undergraduate studies at Shanghai Jiao Tong University
-- **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
+  - Supervisor: Professor Junxian He, who previously advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU)
+- **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024
   - Graduated in June 2024
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
 
